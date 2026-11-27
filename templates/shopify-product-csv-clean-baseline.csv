@@ -1,0 +1,4 @@
+Handle,Title,Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Compare At Price,Cost per item,Variant Inventory Qty,Status,Image Src
+pour-over-kettle,Matte Gooseneck Kettle 1.2L,Kinto Demo,Coffee Gear,"kettle,pour-over",TRUE,Color,Matte Black,KTL-12-BLK,45.00,52.00,18.00,24,active,https://cdn.example.com/kettle-1.jpg
+pour-over-kettle,,,,,,,,,,,,,,https://cdn.example.com/kettle-2.jpg
+stoneware-mug,Stoneware Pour Mug 320ml,Kinto Demo,Drinkware,"mug,ceramic",TRUE,Color,Sand,MUG-04-SND,18.00,,4.85,64,active,https://cdn.example.com/mug-1.jpg
